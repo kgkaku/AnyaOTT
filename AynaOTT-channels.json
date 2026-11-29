@@ -2,7 +2,7 @@
   "playlist_info": {
     "name": "AynaOTT Live Channels Playlist",
     "credit": "@kgkaku",
-    "generated_on": "29-11-2026 at 05:30:03 AM",
+    "generated_on": "29-11-2026 at 03:00:33 PM",
     "total_channels": 242,
     "active_channels": 234,
     "inactive_channels": 8
@@ -2343,7 +2343,7 @@
       "slug": "rongeen-tv",
       "description": "Rongeen TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_7aa9bc44972d65d5a8c822d3927652f7_playmist_rongeen_tv_400x400.jpg",
-      "stream_url": "https://tvsen7.aynaott.com/RongeenTV/index.m3u8",
+      "stream_url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
