@@ -2,7 +2,7 @@
   "playlist_info": {
     "name": "AynaOTT Live Channels Playlist",
     "credit": "@kgkaku",
-    "generated_on": "15-12-2026 at 12:26:59 AM",
+    "generated_on": "16-12-2026 at 01:52:51 AM",
     "total_channels": 243,
     "active_channels": 235,
     "inactive_channels": 8
@@ -795,7 +795,7 @@
       "slug": "iqra-bangla",
       "description": "iqra Bangla brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8",
+      "stream_url": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1035,7 +1035,7 @@
       "slug": "tlc-hd",
       "description": "TLC HD brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.\n",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/EJagkNL2/index.m3u8",
+      "stream_url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1071,7 +1071,7 @@
       "slug": "ytv",
       "description": "YTV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e8cc865d910abad00a75ef72c8247262_playmist_ytv400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
+      "stream_url": "https://tvsen6.aynaott.com/ytv/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1107,7 +1107,7 @@
       "slug": "usa-tv",
       "description": "USA TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8",
+      "stream_url": "https://tvsen7.aynaott.com/USA/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1119,7 +1119,7 @@
       "slug": "cbs-tv",
       "description": "CBS TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5cd9688088c2f3b2201b17378bc5081c_playmist_cbs_tv_400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/34fJSjZP/index.m3u8",
+      "stream_url": "https://tvsen7.aynaott.com/cbs/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1131,7 +1131,7 @@
       "slug": "history-tv",
       "description": "History brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.\n",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/np3JstRE/index.m3u8",
+      "stream_url": "https://tvsen5.aynaott.com/historyen/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1167,7 +1167,7 @@
       "slug": "hbo-2",
       "description": "HBO 2 brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
+      "stream_url": "https://tvsen7.aynaott.com/hbo2/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1203,7 +1203,7 @@
       "slug": "discovery-science",
       "description": "Discovery Science brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
-      "stream_url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
+      "stream_url": "https://tvsen6.aynaott.com/discovery_science/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
@@ -1479,7 +1479,7 @@
       "slug": "bbc-news",
       "description": "BBC News brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
       "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg",
-      "stream_url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
+      "stream_url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8",
       "alternate_url": null,
       "starts_at": null,
       "ends_at": null
